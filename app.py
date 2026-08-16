@@ -12,22 +12,19 @@ import re
 # PAGE CONFIG
 # =========================================================
 
-st.set_page_config(
-    page_title="PolyCode",
-    page_icon="🤖",
-    layout="wide"
-)
+
+
 
 # =========================================================
 # HEADER
 # =========================================================
 
-st.title("PolyCode")
-st.caption(
-    "PolyCode is a multi-language source code analyzer "
-    "for code quality, complexity, structure and issue detection."
+st.title("🔍 PolyCode")
+st.subheader("AI-Powered Multi-Language Code Analyzer")
+st.write(
+    "Analyze code quality, complexity, structure, issues, "
+    "and get smart explanations."
 )
-st.caption("Multi-Language Code Analyzer")
 st.write("🤖 AI Code Explanation")
 st.markdown("""
 ### 🚀 PolyCode Features
