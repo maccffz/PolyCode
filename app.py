@@ -3,7 +3,7 @@ import ast
 
 st.set_page_config(
     page_title="PolyCode - Multi-Language Code Analyzer",
-    page_icon="polycode_icon.png",
+    page_icon="🤖",
     layout="wide"
 )
 import re
